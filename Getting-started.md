@@ -8,6 +8,6 @@ There are a few things you need to setup before you can start working. We are us
 ### Adobe PhoneGap
 PhoneGap is what we use to build our apps for iOS and Android. PhoneGap takes our web application (this repo) and builds an actual app out of it that we can submit to the different appstores. We also use phoneGap to host an local webserver on your computer, which we use to "run" our app on. This is how we actually work in the app, but this will be explained further later on. Now, to install this you should follow step 1 on [this guide](http://docs.phonegap.com/getting-started/1-install-phonegap/cli/) and install the PhoneGap CLI (not the desktop application). Be sure to install the requirements stated in the guide ([Node.js](https://nodejs.org/en/) and [Git](https://git-scm.com/)) before you install the actual CLI. Step 2 is instaling PhoneGap's mobile app, which is nice to have to test your changes on an actual device, but not required to start working.
 
-### 
+### Git
 
 ### J-toker
