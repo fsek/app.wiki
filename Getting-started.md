@@ -10,7 +10,8 @@ PhoneGap is what we use to build our apps for iOS and Android. PhoneGap takes ou
 
 ### Git
 Git gud yao
-[Git workflow (by Ollebulle](https://github.com/fsek/web/wiki/Git-Workflow)
-
+[Git workflow (by Ollebulle)](https://github.com/fsek/web/wiki/Git-Workflow)
+[Spodermon thangs](https://github.com/fsek/web/wiki/saker-spindelm%C3%A4n-g%C3%B6r)
+[Web programing guides](https://github.com/fsek/web/wiki/saker-spindelm%C3%A4n-g%C3%B6r)
 ### J-toker
 J-toker? Lel what a joker.
