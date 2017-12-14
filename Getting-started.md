@@ -1,6 +1,6 @@
 **Spodermons, welcome to the awesome page of the apperino!**
 
-There are a few things you need to setup before you can start working. We are using two systems, [Framework7](http://framework7.io/) and [Adobe PhoneGap](https://phonegap.com/), to help us build our amazing app. Go through the following guide and you should be set to create what ever you'd like. Sky's the limit! XD.
+There are a few things you need to setup before you can start working. We are using a coupple of to help us build our amazing app. Go through the following guide and you should be set to create what ever you'd like. Sky's the limit! XD.
 
 ### Framework 7
 [Framework7](http://framework7.io) is a framework for building iOS and Android apps in HTML. This is already installed and integrated in to this github repository, so you don't need to install anything locally to start using it. However, it is a good idea to look through [Framework7's docs](http://framework7.io) to familiarize yourself with their different components and our app's structure. Almost all of our components in the app comes from Framework7, so if you ever wonder what certain things are or how they work you can most likely find information in their docs. 
