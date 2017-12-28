@@ -1,0 +1,3 @@
+Before you can start working there are a few things you need to set up and install. To help us build this app we're using a couple of different systems that you need to install locally in order to get up and running. Some systems are already integrated in this repository and do not require any installation. Even though you don't need to install everything you should still read through and get an idea of what different things are. Go through the following guide and you should be all set to start working!
+
+Follow this [Installation guide](https://github.com/fsek/app/wiki/Installtion-guide) to set up the required systems. Then you should take a look at OUR SYSTEMS and also workflow
