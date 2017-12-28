@@ -1,15 +1,11 @@
 ## Hello and welcome to the F-app!
 
-We're very glad that you want to work on our platform, but before you can start working there are a few things you need to set up and install. Visit the [Get Started](https://github.com/fsek/app/wiki/Get-started) page and go through all the information and you should be all set to pwn some n00bs.
+We're very glad that you want to work on our platform, but before you can start there are a few things you need to do. Visit the [Get Started](https://github.com/fsek/app/wiki/Get-started) page to get set up and running. If you've already done the [Installation guide](https://github.com/fsek/app/wiki/Installation-guide) and don't know how to proceed, visit [Standard workflow](https://github.com/fsek/app/wiki/Standard-workflow)
 
-To help us build our amazing app we're using a couple of different systems that are listed below. 
-* Adobe PhoneGap
-* Framework7 
+If you wish to learn more about the different systems we use you can read about them in the [Our systems](https://github.com/fsek/app/wiki/Our-systems) page.
 
-The same setup for every OS compared to the website where you need Linux or Mac OS and NOT windows. Here it's fine yo use Windows :).
+Otherwise, we wish you the best of luck in your programming ventures. We're certain that you'll do great! Remember that you can always ask any of us older spodermons for help if you ever run into trouble. Don't be afraid to ask! :)
 
-Some of these you need to install locally in order to get up and running, but others are already integrated into this repository. Even though you don't need to install everything you should still read through and get a hum of what different things are. Go through the following guide and you should be all set to start working!
+## How to be a Spodermon
 
-### How to be a spodermon
-
-[Spodermon thangs](https://github.com/fsek/web/wiki/saker-spindelm%C3%A4n-g%C3%B6r)
+Spodermons do other things than just program awesome applications. We also answer web related emails, handle mail alias, approve memberships etc. This is all described in the [Things spodermons do](https://github.com/fsek/web/wiki/saker-spindelm%C3%A4n-g%C3%B6r) page (in Swedish).
