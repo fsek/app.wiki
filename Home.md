@@ -4,7 +4,7 @@ We're very glad that you want to work on our platform, but before you can start 
 
 If you wish to learn more about the different systems we use you can read about them in the [Our systems](https://github.com/fsek/app/wiki/Our-systems) page.
 
-Otherwise, we wish you the best of luck in your programming ventures. We're certain that you'll do great! Remember that you can always ask any of us older spodermons for help if you ever run into trouble. Don't be afraid to ask! :)
+Otherwise, we wish you the best of luck in your programming ventures. We're certain that you'll do great! Remember that you can always ask any of us older spodermons for help if you ever run into trouble. We normally don't bite, so don't be afraid :)
 
 ## How to be a Spodermon
 
