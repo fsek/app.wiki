@@ -1,6 +1,6 @@
 ## Hello and welcome to the F-app!
 
-We're very glad that you want to work on our platform, but before you can start there are a few things you need to do. Visit the [Get Started](https://github.com/fsek/app/wiki/Get-started) page to get set up and running. If you've already done the [Installation guide](https://github.com/fsek/app/wiki/Installation-guide) and don't know how to proceed, visit [Standard workflow](https://github.com/fsek/app/wiki/Standard-workflow)
+We're very glad that you want to work on our platform, but before you can start there are a few things you need to do. Visit the [Get Started](https://github.com/fsek/app/wiki/Get-started) page to get set up and running. If you've already completed the [Installation guide](https://github.com/fsek/app/wiki/Installation-guide) and don't know how to proceed, visit [Standard workflow](https://github.com/fsek/app/wiki/Standard-workflow).
 
 If you wish to learn more about the different systems we use you can read about them in the [Our systems](https://github.com/fsek/app/wiki/Our-systems) page.
 
