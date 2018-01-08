@@ -6,8 +6,9 @@
 ## Adobe PhoneGap
 PhoneGap is what we use to build our apps for iOS and Android. PhoneGap takes our web application (this repo) and builds an actual app out of it that we can submit to the different app stores. We also use PhoneGap to host a local web server on our computer, which we use to "run" our app on. This is how we actually work in the app, but this will be explained further later on. Now, to install this you should follow step 1 [in this guide](http://docs.phonegap.com/getting-started/1-install-phonegap/cli/) and install the PhoneGap CLI (not the desktop application). Be sure to install the requirements stated in the guide ([Node.js](https://nodejs.org/en/) and [Git](https://git-scm.com/)) before you install the actual CLI. Step 2 is installing PhoneGap's mobile app, which is nice to have to test your changes on an actual device, but not required to start working.
 
-## Git
+## Github
 Git gud yao
+If you ever unsure what a git command does you can always write `git [command] -h` to get its description or just Google it.
 [Git workflow (by Ollebulle)](https://github.com/fsek/web/wiki/Git-Workflow)
 
 [Web programing guides](https://github.com/fsek/web/wiki/Useful-things-to-know-before-using-the-system)
