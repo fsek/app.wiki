@@ -11,7 +11,7 @@ If you're unsure what Github does I would recommend visiting [Our systems](https
 
 ## Step 3 - Starting the web server
 
-When you've opened the project files you are free to change and do whatever you'd like, because you're only changing things locally for yourself ugophjoå. However, it would be quite nice if we also could see the effect of changes that we've made. We do this by hosting a local web server that PhoneGap has supplied us with, which runs the app for us in real time. To start the web server we have to be in the `www` folder in our project, which is why we made the custom `apploc` CMD/Terminal command in the [installation guide](https://github.com/fsek/app/wiki/Installation-guide#step-3---creating-a-custom-cmdterminal-command). Execute `apploc` and then `phonegap serve` to start the actual web server. If you've downloaded the PhoneGap Developer App you should 
+When you've opened the project files you are free to change and do whatever you'd like, because you're only changing things locally for yourself ugophjoå. However, it would be quite nice if you also could see the effect of changes that we've made. We do this by hosting a local web server that PhoneGap has supplied us with, which runs the app for us in real time. To start the web server we have to be in the `www` folder in our project, which is why we made the custom `apploc` CMD/Terminal command in the [installation guide](https://github.com/fsek/app/wiki/Installation-guide#step-3---creating-a-custom-cmdterminal-command). Execute `apploc` and then `phonegap serve` to start the actual web server. If you've downloaded the PhoneGap Developer App you should 
 
 ## Step 4 - Making changes
 
