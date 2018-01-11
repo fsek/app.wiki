@@ -1,6 +1,6 @@
 ## Step 1 - Installing Adobe PhoneGap
 
-To get PhoneGap set up we can start with PhoneGap's own [installation guide](http://docs.phonegap.com/getting-started/1-install-phonegap/cli/). Do step 1 in this guide and install the PhoneGap CLI (Command Line Interface) and not the desktop application. Be sure to install the requirements stated in the guide ([Node.js](https://nodejs.org/en/) and [Git](https://git-scm.com/)) before you install the actual CLI. The reason why we don't use the desktop app is that of its limitations. The CLI is also more practical to use because we're going to work with Github's CLI anyway.  It's important to note that it takes a while to get used to these CLI:s, Github especially, because they do not have an intuitive interface. Rather, they have a lot of different commands that take some time to learn but are better in the long run. With that in mind don't be afraid to ask for help if things ever become confusing. Step 2 of the guide is installing PhoneGap's mobile app, which is a way for you to test your changes on your own device. We haven't tested it to a large extent yet, but it's basically the equivalent of a simple emulator that is also very easy to set up. Most of our testing is done in web browsers, but sometimes we need to emulate a real device to test or debug certain things. An emulator is not required to start working, but a very handy tool to have. Therefore, I would highly recommend setting one up and the PhoneGap app is an easy solution for this. How to use their app is described further in [Standard workflow](https://github.com/fsek/app/wiki/Standard-workflow#step-2---starting-the-web-server) later on. 
+To get PhoneGap set up we can start with PhoneGap's own [installation guide](http://docs.phonegap.com/getting-started/1-install-phonegap/cli/). Do step 1 in this guide and install the PhoneGap CLI (Command Line Interface) and not the desktop application. Be sure to install the requirements stated in the guide ([Node.js](https://nodejs.org/en/) and [Git](https://git-scm.com/)) before you install the actual CLI. The reason why we don't use the desktop app is that of its limitations. The CLI is also more practical to use because we're going to work with Github's CLI anyway.  It's important to note that it takes a while to get used to these CLI:s, Github especially, because they do not have an intuitive interface. Rather, they have a lot of different commands that take some time to learn but are better in the long run. With that in mind don't be afraid to ask for help if things ever become confusing. Step 2 of the guide is installing PhoneGap's mobile app, which is a way for you to test your changes on your own device. We haven't tested it to a large extent yet, but it's basically the equivalent of a simple emulator that is very easy to set up. For now, this will do perfectly fine though and I would recommend downloading it. How to use their app is described further later on in [Standard workflow](https://github.com/fsek/app/wiki/Standard-workflow#step-2---starting-the-web-server). 
 
 ## Step 2 - Cloning the Github repository
 
@@ -8,11 +8,19 @@ A repository or repo is, in other words, a Github project where all of our files
 
 ![Cloning repository](http://i.imgur.com/fNF1NXy.jpg)
 
-The last thing you need to do is to pick what directory you're cloning into i.e. where you want to save the project files. Personally, I have a folder on my desktop with both the app and web repo in it called "Spindel". Open the file explorer and copy the path to the folder you chose, which would be `C:\Users\fredr\Desktop\spindel\apptk` for me. Now, with all of this in mind, the syntax for the whole clone command is 
+The last thing you need to do is to pick what directory you're cloning into i.e. where you want to save the project files. Personally, I have a folder in documents with both the app and web repo in it called "Spindel". Open the CMD/Terminal and navigate to the directory of your choice with the commands `dir`, `ls`, `cd` and maybe `mkdir`. The current directory is shown on the left-hand side of the CMD/Terminal. `dir`(Windows) and `ls` (Mac/Linux) does the same thing for different OS and shows the current directory's content. `cd` changes the current directory with the syntax `cd [directory]`. For example, if my current directory is `C:\Users\fredr` then `dir` would show a list of all files and folders in my fredr user folder, one of which would be `Documents`. If I want to enter `Documents`, i.e. change my current directory to `Documents`, I would execute 
 
-`git clone [repo cloning link] [directory path]`
+`cd Documents` 
 
-Open up CMD/Terminal and execute the command and you should see it start downloading files. Feel free to start with the next step while you're downloading the files. If you've done everything correctly you should have a new app folder in the directory you chose.
+and the left-hand side would change to `C:\Users\fredr\Documents`. You can always go up one level in the directory tree with `cd ..` and, in this case, return to `C:\Users\fredr`. While in `Documents` you can execute 
+
+`mkdir Spindel` 
+
+and create a new folder called "Spindel" in `Documents`. `dir` should now also show `Spindel` and `cd Spindel` will change the current directory to `C:\Users\fredr\Documents\Spindel`. Now, when you've navigated to the directory you want to clone into, execute
+
+`git clone [repo cloning link]`
+
+and you should see it start downloading files. Feel free to start with the next step while you're downloading the files. If you've done everything correctly you should have a new `app` folder in the directory you chose.
 
 ## Step 3 - Creating a custom CMD/Terminal command
 
@@ -20,11 +28,11 @@ When you've successfully cloned the repo you'll have a local folder somewhere on
 
 ### Windows
 
-First, open the project folder in the file explorer, navigate to the www folder and copy its address from the top. The address should look something like `C:\...\app\www`. Open notepad, type `cd` (a CMD/Terminal command that changes directory) and paste the address. The file should now be looking something like this `cd C:\...\app\www`. Save the file on your desktop as `apploc.cmd` or with whatever name you see fit. Note that the filename must end with `.cmd` and have the type `All Files` (see figure below).
+First, open the project folder in the file explorer, navigate to the www folder and copy its address from the top. The address should look something like `C:\...\app\www`. Open notepad, type `cd` and paste the address. The file should now be looking something like this `cd C:\...\app\www`. Save the file on your desktop as `apploc.cmd` or with whatever name you see fit. Note that the filename must end with `.cmd` and have the type `All Files` (see figure below).
 
 ![Saving custom command file windows](https://i.gyazo.com/d3b97566f1f296c5ab4fb19560c7e5a7.png)
 
-Now, go back to the file explorer and navigate to your `nodejs` folder in `Program Files`. It should have an address close to `C:\Program Files\nodejs`. Move the `apploc.cmd` file into that folder and try executing it in CMD by typing `apploc` and hitting return. If everything works you should see the current directory on the left-hand side change to the project's `www` folder.
+Now, go back to the file explorer and navigate to your `nodejs` folder in `Program Files/Program`. It should have an address close to `C:\Program Files\nodejs`. Move the `apploc.cmd` file into that folder and try executing it in CMD by typing `apploc` and hitting return. If everything works you should see the current directory on the left-hand side change to the project's `www` folder.
 
 ### MacOS and Linux
 
