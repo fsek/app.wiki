@@ -44,9 +44,10 @@ How dis workz? Idk :(
 
 To actually start coding you also need a text editor, much like Eclipse for Java. For this project, I would recommend using [Sublime Text](https://www.sublimetext.com). Sublime is a solid editor that is very straightforward, easy to set up and is what I use personally. Another editor, that I think is generally better than Sublime, is [Atom](https://www.atom.io). I don't recommend Atom for this specific project though because its color theme bugs out with our special Template7 scripts. However, in other projects, I think Atom is better because it has more customizability and a nice integration with Github. If you have another editor that you prefer, that's perfectly fine too. Whatever editor you end up using just make sure to use our standard and set the tab width to two and indent using spaces (soft tabs). In Sublime you do this by going to `Preferences - Settings`, which should open a new sublime window with two columns. In the left column, there are the default settings and in the right your own personal settings. In the personal column you want to add 
 
-`"tab_size": 2,`
-
-`"translate_tabs_to_spaces": true`
+``` 
+"tab_size": 2,
+"translate_tabs_to_spaces": true
+```
 
 Note, that you need to put a comma at the end of each line (except the last one) for the settings to apply.
 
