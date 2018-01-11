@@ -8,7 +8,7 @@ A repository or repo is, in other words, a Github project where all of our files
 
 ![Cloning repository](http://i.imgur.com/fNF1NXy.jpg)
 
-The last thing you need to do is to pick what directory you're cloning into i.e. where you want to save the project files. Personally, I have a folder in documents with both the app and web repo in it called "Spindel". Open the CMD/Terminal and navigate to the directory of your choice with the commands `dir`, `ls`, `cd` and maybe `mkdir`. The current directory is shown on the left-hand side of the CMD/Terminal. `dir`(Windows) and `ls` (Mac/Linux) does the same thing for different OS and shows the current directory's content. `cd` changes the current directory with the syntax `cd [directory]`. For example, if my current directory is `C:\Users\fredr` then `dir` would show a list of all files and folders in my fredr user folder, one of which would be `Documents`. If I want to enter `Documents`, i.e. change my current directory to `Documents`, I would execute 
+The last thing you need to do is to pick what directory you're cloning into i.e. where you want to save the project files. Personally, I have a folder in documents with both the app and web repo in it called "Spindel". Open the CMD/Terminal and navigate to the directory of your choice with the commands `dir`, `ls`, `cd` and maybe `mkdir`. The current directory is shown on the left-hand side of the CMD/Terminal. `dir`(Windows) and `ls` (Mac/Linux) does the same thing for different OS and shows the current directory's content. `cd` changes the current directory with the syntax `cd [directory]`. For example, if your current directory is `C:\Users\fredrik` then `dir` would show a list of all files and folders in your fredrik user folder, one of which would be `Documents`. If you want to enter `Documents`, i.e. change your current directory to `Documents`, I would execute 
 
 ```
 cd Documents
@@ -16,11 +16,15 @@ cd Documents
 
 and the left-hand side would change to `C:\Users\fredr\Documents`. You can always go up one level in the directory tree with `cd ..` and, in this case, return to `C:\Users\fredr`. While in `Documents` you can execute 
 
-`mkdir Spindel` 
+```
+mkdir Spindel
+``` 
 
 and create a new folder called "Spindel" in `Documents`. `dir` should now also show `Spindel` and `cd Spindel` will change the current directory to `C:\Users\fredr\Documents\Spindel`. Now, when you've navigated to the directory you want to clone into, execute
 
-`git clone [repo cloning link]`
+```
+git clone [repo cloning link]
+```
 
 and you should see it start downloading files. Feel free to start with the next step while you're downloading the files. If you've done everything correctly you should have a new `app` folder in the directory you chose.
 
