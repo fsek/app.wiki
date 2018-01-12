@@ -1,7 +1,6 @@
-Getting started with this platform is fairly simple. First, you need to install some requirements so follow this [Installation guide](https://github.com/fsek/app/wiki/Installation-guide) to get set up.
+Getting started with this platform is fairly simple, but there are a few things you need to set up and install. Follow this [Installation guide](https://github.com/fsek/app/wiki/Installation-guide) to install the requirements and get set up. We use more systems than mentioned in the [Installation guide](https://github.com/fsek/app/wiki/Installation-guide), but these are already integrated into this repository and do not require any installation. I would recommend reading about all the different systems we use in [Our systems](https://github.com/fsek/app/wiki/Our-systems) later on when you're up and running. It's important to understand these to follow the structure of our project.
 
-Before you can start working there are a few things you need to set up and install. To help us build this app we're using a couple of different systems that you need to install locally in order to get up and running. Some systems are already integrated into this repository and do not require any installation. Even though you don't need to install everything you should still read through and get an idea of what different things are. Go through the following guide and you should be all set to start working!
-Follow this  the required systems. Then you should take a look at OUR SYSTEMS and also workflow
+If you've installed all the requirements I would recommend the following guides if you're new to HTML, CSS and Javascript programming. Otherwise, visit [Standard workflow](https://github.com/fsek/app/wiki/Standard-workflow).
 
 ### Recommended learning resources and code references
 * HTML
