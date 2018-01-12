@@ -1,6 +1,7 @@
-Before you can start working there are a few things you need to set up and install. To help us build this app we're using a couple of different systems that you need to install locally in order to get up and running. Some systems are already integrated into this repository and do not require any installation. Even though you don't need to install everything you should still read through and get an idea of what different things are. Go through the following guide and you should be all set to start working!
+Getting started with this platform is fairly simple. First, you need to install some requirements so follow this [Installation guide](https://github.com/fsek/app/wiki/Installation-guide) to get set up.
 
-Follow this [Installation guide](https://github.com/fsek/app/wiki/Installation-guide) to set up the required systems. Then you should take a look at OUR SYSTEMS and also workflow
+Before you can start working there are a few things you need to set up and install. To help us build this app we're using a couple of different systems that you need to install locally in order to get up and running. Some systems are already integrated into this repository and do not require any installation. Even though you don't need to install everything you should still read through and get an idea of what different things are. Go through the following guide and you should be all set to start working!
+Follow this  the required systems. Then you should take a look at OUR SYSTEMS and also workflow
 
 ### Recommended learning resources and code references
 * HTML
