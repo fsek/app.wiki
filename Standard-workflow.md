@@ -1,4 +1,4 @@
-If you've followed the [Installation guide](https://github.com/fsek/app/wiki/Installation-guide) you should have all the requirements set up to start working. Now we're going to take a look at how you actually work and use everything you've just installed.
+If you've followed the [Installation guide](https://github.com/fsek/app/wiki/Installation-guide) you should have all the requirements set up to start working. Now we're going to take a look at how you actually do some work and use everything you've just installed.
 
 ## Step 1 - Opening project folder
 
