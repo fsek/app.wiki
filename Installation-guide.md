@@ -8,7 +8,7 @@ A repository or repo is, in other words, a Github project where all of our files
 
 ![Cloning repository](http://i.imgur.com/fNF1NXy.jpg)
 
-The last thing you need to do is to pick what directory you're cloning into i.e. where you want to save the project files. Personally, I have a folder in documents with both the app and web repo in it called "Spindel". Open the CMD/Terminal and navigate to the directory of your choice with the commands `dir`, `ls`, `cd` and maybe `mkdir`. The current directory is shown on the left-hand side of the CMD/Terminal. `dir`(Windows) and `ls` (Mac/Linux) does the same thing for different OS and shows the current directory's content. `cd` changes the current directory with the syntax `cd [directory]`. For example, if your current directory is `C:\Users\fredrik` then `dir` would show a list of all files and folders in your fredrik user folder, one of which would be `Documents`. If you want to enter `Documents`, i.e. change your current directory to `Documents`, you would execute 
+The last thing you need to do is to pick what directory you're cloning into i.e. where you want to save the project files. Personally, I have a folder in documents with both the app and web repo in it called "Spindel". Open the CMD/Terminal and navigate to the directory of your choice with the commands `dir`, `ls`, `cd` and `mkdir`. The current directory is shown on the left-hand side of the CMD/Terminal. `dir`(Windows) and `ls` (Mac/Linux) does the same thing for different OS and shows the current directory's content. `cd` changes the current directory with the syntax `cd [directory]`. For example, if your current directory is `C:\Users\fredrik` then `dir` would show a list of all files and folders in your fredrik user folder, one of which would be `Documents`. If you want to enter `Documents`, i.e. change your current directory to `Documents`, you would execute 
 
 ```
 cd Documents
@@ -20,7 +20,7 @@ and the left-hand side would change to `C:\Users\fredr\Documents`. You can alway
 mkdir Spindel
 ``` 
 
-and create a new folder called "Spindel" in `Documents`. `dir` should now also show `Spindel` and `cd Spindel` will change the current directory to `C:\Users\fredr\Documents\Spindel`. Now, when you've navigated to the directory you want to clone into, execute
+and create a new folder (make a directory) called "Spindel" in `Documents`. `dir` should now also show `Spindel` and `cd Spindel` will change the current directory to `C:\Users\fredr\Documents\Spindel`. Now, when you've navigated to the directory you want to clone into, execute
 
 ```
 git clone [repo cloning link]
@@ -40,13 +40,16 @@ First, open the project folder in the file explorer, navigate to the www folder 
 
 Now, go back to the file explorer and navigate to your `nodejs` folder in `Program Files/Program`. It should have an address close to `C:\Program Files\nodejs`. Move the `apploc.cmd` file into that folder and try executing it in CMD by typing `apploc` and hitting return. If everything works you should see the current directory on the left-hand side change to the project's `www` folder.
 
-### MacOS and Linux
+### MacOS 
+
+
+### Linux
 
 How dis workz? Idk :(
 
 ## Step 4 - Installing a text editor
 
-To actually start coding you also need a text editor, much like Eclipse for Java. For this project, I would recommend using [Sublime Text](https://www.sublimetext.com). Sublime is a solid editor that is very straightforward, easy to set up and is what I use personally. Another editor, that I think is generally better than Sublime, is [Atom](https://www.atom.io). I don't recommend Atom for this specific project though because its color theme bugs out with our special Template7 scripts. However, in other projects, I think Atom is better because it has more customizability and a nice integration with Github. If you have another editor that you prefer, that's perfectly fine too. Whatever editor you end up using just make sure to use our standard and set the tab width to two and indent using spaces (soft tabs). In Sublime you do this by going to `Preferences - Settings`, which should open a new sublime window with two columns. In the left column, there are the default settings and in the right your own personal settings. In the personal column you want to add 
+To actually start coding you also need a text editor, much like Eclipse for Java. For this project, I would recommend using [Sublime Text](https://www.sublimetext.com). Sublime is a solid editor that is very straightforward, easy to set up and is what I use personally. Another editor, that I think is generally better than Sublime, is [Atom](https://www.atom.io). I don't recommend Atom for this specific project though because its color theme bugs out with our special Template7 scripts. However, in other projects, I think Atom is better because it has more customizability and a nice integration with Github. If you have another editor that you prefer, that's perfectly fine too. Whatever editor you end up using just make sure to use our standard and set the tab width to two and indent using spaces (soft tabs). In Sublime you do this by going to `Preferences - Settings`, which should open a new sublime window with two columns. In the left column, there are the default settings and in the right your own personal settings. In the personal column, you want to add 
 
 ``` 
 "tab_size": 2,
@@ -57,4 +60,4 @@ Note, that you need to put a comma at the end of each line (except the last one)
 
 <br>
 
-Next, we'll take a look at how you actually use these systems in [Standard workflow](https://github.com/fsek/app/wiki/Standard-workflow)
+You have now installed everything that you need to get started. However, before you can continue you also need to be able to write some actual code. The F-app is built with HTML, CSS, and Javascript and if you're not familiar with these languages I would recommend going through some guides/tutorials [here](https://github.com/fsek/app/wiki/Get-started#recommended-learning-resources-and-code-references). Otherwise, we'll take a look at the [standard workflow](https://github.com/fsek/app/wiki/Standard-workflow).
