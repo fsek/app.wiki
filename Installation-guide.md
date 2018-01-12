@@ -40,10 +40,7 @@ First, open the project folder in the file explorer, navigate to the www folder 
 
 Now, go back to the file explorer and navigate to your `nodejs` folder in `Program Files/Program`. It should have an address close to `C:\Program Files\nodejs`. Move the `apploc.cmd` file into that folder and try executing it in CMD by typing `apploc` and hitting return. If everything works you should see the current directory on the left-hand side change to the project's `www` folder.
 
-### MacOS 
-
-
-### Linux
+### MacOS and Linux
 
 How dis workz? Idk :(
 
@@ -61,4 +58,4 @@ Note, that you need to put a comma at the end of each line (except the last one)
 <br>
 <br>
 
-You have now installed everything that you need to get started. However, before you can continue you also need to be able to write some actual code. The F-app is built with HTML, CSS, and Javascript and if you're not familiar with these languages I would recommend going through some guides/tutorials [here](https://github.com/fsek/app/wiki/Get-started#recommended-learning-resources-and-code-references). Otherwise, we'll take a look at the [Atandard workflow](https://github.com/fsek/app/wiki/Standard-workflow).
+You have now installed everything that you need to get started. However, before you can continue you also need to be able to write some actual code. The F-app is built with HTML, CSS, and Javascript and if you're not familiar with these languages I would recommend going through some guides/tutorials [here](https://github.com/fsek/app/wiki/Get-started#recommended-learning-resources-and-code-references). Otherwise, we'll take a look at the [Standard workflow](https://github.com/fsek/app/wiki/Standard-workflow).
