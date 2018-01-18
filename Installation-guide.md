@@ -26,7 +26,7 @@ and create a new folder (make a directory) called "Spindel" in `Documents`. `dir
 git clone [repo cloning link]
 ```
 
-and you should see it start downloading files. Feel free to start with the next step while you're downloading the files. If you've done everything correctly you should have a new `app` folder in the directory you chose.
+and you should see it start downloading files. Note, that you should not keep the parentheses and replace `[repo cloning link]` with the link. Feel free to start with the next step while you're downloading the files. If you've done everything correctly you should have a new `app` folder in the directory you chose.
 
 ## Step 3 - Creating a custom CMD/Terminal command
 
