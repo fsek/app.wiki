@@ -69,6 +69,7 @@ The first time you start the web server it will ask you if you want to send info
 
 ## Step 4 - Making changes and testing them on multiple devices and OS
 
+
 - recommend to familiarize yourself with the project structure, link to our systems
 - debugging in the browser, changing devices and os (css files)
 
