@@ -7,10 +7,10 @@ When you're finished and happy with your changes you want to apply them to the m
 [Framework7](http://framework7.io) is a framework for building iOS and Android apps in HTML. This is already installed and integrated into this GitHub repository, so you don't need to install anything locally to start using it. However, it is still a good idea to look through [Framework7's docs](http://framework7.io) to familiarize yourself with their different components and our app's structure. Almost all of our components in the app comes from Framework7, so if you ever wonder what certain things are or how they work you can most likely find information in their docs. 
 
 ## Template 7
-TBD
+[Template 7](http://idangero.us/template7/)
 
 ## Adobe PhoneGap
 PhoneGap is what we use to build our apps for iOS and Android. PhoneGap takes our web application (this repo) and builds an actual app out of it that we can submit to the different app stores. We also use PhoneGap to host a local web server on our computer, which we use to "run" our app on. This is how we actually work in the app and is explained further in [Standard workflow](https://github.com/fsek/app/wiki/Standard-workflow). 
 
 ## J-toker
-TBD
+[J-toker](https://github.com/lynndylanhurley/j-toker)
