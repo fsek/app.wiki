@@ -90,7 +90,8 @@ To actually start coding you also need a text editor, much like Eclipse for Java
 
 ``` 
 "tab_size": 2,
-"translate_tabs_to_spaces": true
+"translate_tabs_to_spaces": true,
+"ensure_newline_at_eof_on_save": true
 ```
 
 Note, that you need to put a comma at the end of each line (except the last one) for the settings to apply.
